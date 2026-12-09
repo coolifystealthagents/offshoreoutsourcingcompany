@@ -8,20 +8,7 @@ const DATE_LABEL = 'October 2, 2026';
 const SITE = 'https://offshoreoutsourcingcompany.com';
 const IMAGE = '/philippines-operations-team.svg';
 
-export const october2BlogPosts = [
-  { slug: 'offshore-insurance-claim-first-notice-intake', title: 'How to Run Insurance Claim First-Notice Intake with an Offshore Team', excerpt: 'A practical design for delegating first-notice-of-loss intake while adjusters and licensed owners retain coverage and settlement decisions.', service: '/services/customer-support-operations' },
-  { slug: 'philippines-subscription-dunning-operations', title: 'Designing Subscription Dunning Operations for a Philippines Team', excerpt: 'A customer-aware dunning workflow for offshore billing support, with clear payment, access, and exception boundaries.', service: '/services/finance-administration' },
-  { slug: 'offshore-supplier-onboarding-data-validation', title: 'Offshore Supplier Onboarding Data Validation Without Approval Risk', excerpt: 'How to delegate supplier-record preparation while keeping identity, banking, tax, compliance, and approval decisions controlled.', service: '/services/vendor-coordination' },
-  { slug: 'philippines-rma-returns-coordination', title: 'A Philippines RMA and Product Returns Coordination Workflow', excerpt: 'Design product-return coordination with clear eligibility, logistics, inspection, refund, and fraud boundaries.', service: '/services/ecommerce-operations' },
-  { slug: 'offshore-construction-submittal-register-administration', title: 'Offshore Construction Submittal Register Administration', excerpt: 'A controlled workflow for delegating submittal tracking without shifting design review, contractual acceptance, or field authority.', service: '/services/project-tracking' },
-  { slug: 'philippines-marketplace-seller-dispute-operations', title: 'Marketplace Seller Dispute Operations for a Philippines Team', excerpt: 'How to delegate marketplace case assembly and deadline control while retaining policy, fraud, and financial decisions.', service: '/services/ecommerce-operations' },
-  { slug: 'offshore-fleet-maintenance-work-order-coordination', title: 'Offshore Fleet Maintenance Work-Order Coordination', excerpt: 'A workflow for remote maintenance scheduling and evidence control that keeps safety and return-to-service authority with qualified owners.', service: '/services/operations-coordination' },
-  { slug: 'philippines-employee-expense-audit-preparation', title: 'Employee Expense Audit Preparation with a Philippines Team', excerpt: 'Delegate receipt checks and exception preparation without handing over reimbursement approval, tax interpretation, or misconduct decisions.', service: '/services/finance-administration' },
-  { slug: 'offshore-commercial-lease-abstract-administration', title: 'Offshore Commercial Lease Abstract Administration', excerpt: 'A careful workflow for lease data capture and deadline monitoring that leaves legal interpretation and tenant decisions with authorized owners.', service: '/services/data-quality-review' },
-  { slug: 'philippines-privacy-rights-request-intake', title: 'Privacy Rights Request Intake for a Philippines Operations Team', excerpt: 'A privacy-request intake model that supports identity checks, deadlines, discovery, and evidence without delegating legal determinations.', service: '/services/customer-support-operations' },
-  { slug: 'offshore-field-service-dispatch-coordination', title: 'Offshore Field Service Dispatch Coordination', excerpt: 'A dispatch model for remote scheduling, technician handoffs, customer updates, and escalation without remote safety or repair decisions.', service: '/services/operations-coordination' },
-  { slug: 'philippines-wholesale-rebate-claim-administration', title: 'Wholesale Rebate Claim Administration with a Philippines Team', excerpt: 'A controlled process for claim intake, eligibility evidence, deduction matching, and review without delegating commercial approval.', service: '/services/sales-operations-support' },
-] as const;
+export const october2BlogPosts: Array<{slug:string; title:string; excerpt:string; service:string}> = [];
 
 const escapeHtml = (value: string) => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 const inline = (value: string) => escapeHtml(value)

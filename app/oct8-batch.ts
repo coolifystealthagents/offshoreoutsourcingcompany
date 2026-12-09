@@ -1,18 +1,18 @@
 const date='2026-10-08',hero='/philippines-operations-team.svg';
 type Spec={slug:string;title:string;excerpt:string;work:string;owner:string;decision:string};
 const specs:Spec[]=[
- {slug:'offshore-operations-queue-owner-conflict',title:'Resolve an Offshore Operations Queue Owner Conflict',excerpt:'Preserve assignment evidence and route a current-owner decision without losing work between teams.',work:'a work item that shows two active owners',owner:'the queue manager and process owner',decision:'which owner is accountable now and how the conflicting assignment should be corrected'},
- {slug:'philippines-shift-handoff-acceptance-evidence',title:'Prove Shift Handoff Acceptance with a Philippines Team',excerpt:'Connect sent, received, acknowledged, and first-action evidence across distributed coverage.',work:'a shift handoff with no attributable acceptance event',owner:'the outgoing and incoming service owners',decision:'whether responsibility transferred and which obligations need renewed acknowledgement'},
- {slug:'offshore-access-request-scope-review',title:'Review the Scope of an Offshore Access Request',excerpt:'Request the minimum permission needed while preserving approval, expiry, and verification evidence.',work:'a recurring task blocked by missing or excessive access',owner:'system, security, and business owners',decision:'whether to provision, narrow, reassign, or stop the request'},
- {slug:'outsourced-customer-update-version-conflict',title:'Handle an Outsourced Customer Update Version Conflict',excerpt:'Compare source, draft, approval, and later changes before a stale message becomes a promise.',work:'a customer update whose source changed after drafting',owner:'communication and source-system owners',decision:'which version supports the update and whether renewed approval is required'},
- {slug:'offshore-vendor-record-identity-conflict',title:'Review an Offshore Vendor Record Identity Conflict',excerpt:'Compare legal entity, account, contact, tax, and payment references without approving a risky change.',work:'a vendor record whose identity differs across systems',owner:'vendor-master, finance, tax, and compliance owners',decision:'whether the records describe one approved vendor and what needs correction'},
- {slug:'philippines-ecommerce-effective-time-control',title:'Control Ecommerce Effective Times with a Philippines Team',excerpt:'Keep requested, approved, scheduled, and published times separate across product systems.',work:'a catalog or pricing change with conflicting effective times',owner:'catalog, pricing, and publication owners',decision:'which approved value becomes effective and when'},
- {slug:'outsourced-report-denominator-drift',title:'Detect Denominator Drift in an Outsourced Weekly Report',excerpt:'Tie every rate to its definition, population, exclusions, and source before publishing a false trend.',work:'a weekly metric whose denominator or exclusion rule changed',owner:'reporting and business metric owners',decision:'which definition applies and how the comparability break should be disclosed'},
- {slug:'offshore-customer-escalation-recipient-check',title:'Verify the Recipient of an Offshore Customer Escalation',excerpt:'Confirm identity and minimum necessary context before sensitive information leaves the routine queue.',work:'a sensitive escalation addressed to an uncertain recipient',owner:'service, privacy, and security owners',decision:'which verified recipient may receive the minimum necessary information'},
- {slug:'philippines-content-rights-expiry-review',title:'Review Content Rights Expiry with Philippines Marketing Support',excerpt:'Connect source, license scope, approval, publication locations, and removal evidence before expiry.',work:'a published asset whose license or approval window is ending',owner:'marketing, brand, legal, and content owners',decision:'whether the asset remains authorized, requires replacement, or must be removed'},
- {slug:'offshore-interview-panel-change-handoff',title:'Handle an Interview Panel Change with Offshore Recruiting Support',excerpt:'Preserve candidate communication, availability, authority, and accommodation routing through change.',work:'an interview whose panel or schedule changed after confirmation',owner:'the recruiter, hiring manager, and accommodations owner',decision:'which panel and schedule remain authorized and what must be reconfirmed'},
- {slug:'outsourced-payment-hold-owner-transfer',title:'Transfer Ownership of an Outsourced Payment Hold',excerpt:'Keep the reason, evidence, authority, and next action intact when a finance exception changes hands.',work:'a payment-related hold moving between reviewers',owner:'finance, treasury, and payment-approval owners',decision:'whether the hold remains, changes, or is released under policy'},
- {slug:'offshore-offboarding-automation-ownership',title:'Transfer Automation Ownership During Offshore Staff Offboarding',excerpt:'Inventory scheduled jobs, tokens, alerts, templates, and integrations before access removal.',work:'automations and reusable artifacts owned by a departing specialist',owner:'system, security, and process owners',decision:'which artifacts remain valid, require reassignment, or must be disabled'}
+
+
+
+
+
+
+
+
+
+
+
+
 ];
 const paragraphs=(s:Spec)=>[
  `An offshore support lane becomes unreliable when ${s.work} is handled through memory or private chat. Open one controlled case and record entity, record identifier, queue, channel, dates, current status, and exact unresolved question. Preserve the source before refreshing, editing, forwarding, or correcting it. A screenshot can support review, but a native record, export, version, or event identifier is stronger. The first objective is not to make the case look clean; it is to retain what the specialist received and what systems showed at that moment.`,
@@ -37,11 +37,11 @@ export const october8BlogIndexPosts=specs.map(s=>({slug:s.slug,title:s.title,exc
 
 type RSpec={slug:string;title:string;excerpt:string;question:string;population:string;signals:string[]};
 const rs:RSpec[]=[
- {slug:'offshore-handoff-acceptance-latency-research',title:'Offshore handoff acceptance latency research',excerpt:'A time-aware study of sent, received, acknowledged, and owner-ready handoffs.',question:'how long handoffs wait for attributable acceptance and which evidence gaps explain delay',population:'routine, urgent, cross-team, and returned offshore handoffs',signals:['send event','recipient identity','receipt evidence','acceptance event','open obligations','first owner action']},
- {slug:'philippines-customer-update-lineage-research',title:'Philippines customer update source-lineage research',excerpt:'Test whether outbound updates trace to the exact source and approval available when sent.',question:'whether a customer update can be reconstructed from the source and approval available at send time',population:'status emails, case replies, notices, and approved updates',signals:['source version','draft version','approval event','send event','recipient scope','later correction']},
- {slug:'offshore-queue-owner-agreement-research',title:'Offshore service queue owner-agreement research',excerpt:'A blinded review of whether independent reviewers identify the same owner and route.',question:'whether independent reviewers assign the same accountable owner and stop condition',population:'cases across support, operations, reporting, recruiting, and exception queues',signals:['case identity','current owner','policy source','unresolved decision','stop condition','escalation route']},
- {slug:'offshore-access-removal-evidence-research',title:'Offshore access removal evidence research',excerpt:'A least-privilege protocol for accounts, sessions, tokens, automations, and artifacts.',question:'whether access and reusable artifacts are removed or reassigned at the authorized time',population:'departing employees, contractors, roles, sessions, tokens, and automations',signals:['identity inventory','role removal','session revocation','token rotation','artifact ownership','post-removal test']},
- {slug:'outsourced-exception-recurrence-research',title:'Outsourced exception recurrence research',excerpt:'Distinguish incomplete closure, new evidence, and recurring workflow defects.',question:'why closed exceptions reopen and which patterns point to control defects',population:'reopened service, customer, access, vendor, and reporting exceptions',signals:['original cause','closure basis','new trigger','same-record recurrence','owner transfer','corrective action']}
+
+
+
+
+
 ];
 const researchBody=(s:RSpec)=>[
  `Decision and boundary. This study asks ${s.question}. It examines ${s.population}. The output is a reproducible register and owner packet, not a declaration that an action is valid. GAO's Green Book provides a framework for responsibility, quality information, control activities, and monitoring. NIST SP 800-53 supports attributable events and restricted permissions. The NIST Privacy Framework and National Archives guidance reinforce purposeful collection and durable evidence. Company policy and accountable owners determine actual treatment.`,
