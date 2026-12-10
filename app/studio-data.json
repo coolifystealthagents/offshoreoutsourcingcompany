@@ -39,59 +39,53 @@
       "slug": "operations-coordination",
       "title": "Operations Coordination",
       "description": "Filipino operations coordinators can assign recurring requests, update owners and due dates, prepare handoffs, and route exceptions to the client reviewer.",
-      "intro": "Filipino operations coordinators can assign recurring requests, update owners and due dates, prepare handoffs, and route exceptions to the client reviewer. A defined role gives recurring work a dependable place to land. Instead of asking your team to remember each loose end, agree what starts the task, what a useful finish looks like, and when a question must return to your manager.",
+      "intro": "Bring an active workflow such as supplier delivery updates, scheduling, or cross-team requests. A coordinator keeps the queue and handoff record current. Your operations lead sets the priorities and decides what to do when a commitment conflicts with capacity.",
       "audience": "For operations leaders whose recurring requests, due dates, and handoffs are spread across inboxes or meetings, creating unclear ownership and avoidable follow-up work.",
       "scope": [
-        "Operations Coordination covers operations coordination work such as assigning requests and maintaining owners and due dates.",
-        "The operations coordinator can also handle preparing daily handoffs and chasing missing inputs within a documented queue and schedule.",
-        "The lane can include updating exception logs and owner-ready status notes, with unusual cases returned to a named client owner."
+        "Record each accepted request with its due date, owner, required input, and dependency.",
+        "Follow up on approvals or scheduling gaps using the cadence agreed with your team.",
+        "Use overlapping working hours to route time-sensitive blockers and leave a clear record for the next shift."
       ],
       "inputs": [
-        "A current request list with priority and due-date rules",
-        "Examples of complete handoffs and common exceptions",
-        "Named owners, escalation contacts, and system permissions"
+        "A pilot task list with a representative week of due dates and dependencies",
+        "A workflow map or current routing rules with review and escalation owners",
+        "The status vocabulary and schedule your teams already use"
       ],
       "outputs": [
-        "A current work queue with owners and due dates",
-        "A daily handoff note for open and blocked work",
-        "A weekly exception and workload review packet"
+        "An activity log showing the latest status, owner, and next check for each open item",
+        "A handoff note summarizing the blockers that need decisions and when the decisions are due",
+        "A weekly coordination report that shows missed and upcoming commitments, open exceptions, and who owns each response"
       ],
       "controls": [
-        "Required-field and source checks are completed before each operations coordination item is closed.",
-        "A reviewer samples completed records against approved examples and records the reason for rework.",
-        "Queue age, exceptions, accuracy, and unresolved questions are reviewed with the client each week."
+        "Check that each blocked task points to a specific missing input and the person who can supply it.",
+        "Keep promised dates separate from internal follow-up dates so the report reflects actual commitments.",
+        "Review overdue items and service-level exceptions with the operations lead using links to the underlying records."
       ],
       "workflow": [
-        "Agree the queue, service levels, owners, and examples for operations coordination before access is granted.",
-        "The operations coordinator reviews new work, checks required fields, and records missing information.",
-        "Routine items move through the approved checklist while exceptions are paused and routed to the client owner.",
-        "Completed work is logged with evidence, then sampled during the weekly review so the instructions can improve."
+        "Map the trigger, required fields, handoff point, and closure evidence for one recurring lane.",
+        "During the daily check-in, update active work and send overdue dependencies to the named owner.",
+        "Leave a shift handoff with open items, decisions needed, and the next checkpoint. Compare the weekly summary with source records before forwarding it."
       ],
       "boundaries": [
-        "Priority changes and tradeoffs between teams remains a client decision and is never inferred by the delivery team.",
-        "Commitments outside the approved service level requires approval from the named client owner before work continues."
+        "Your operations lead approves changes in priority when departments compete for time or resources.",
+        "Your vendor or logistics owner confirms new external commitments. The coordinator records and communicates confirmed changes within the agreed scope."
       ],
       "scenarios": [
-        "A shared inbox has no consistent owner or follow-up rhythm. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
-        "Daily handoffs omit blockers and create repeated questions. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
-        "Managers need one view of aging requests across several tools. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context."
+        "A supplier changes a delivery window that overlaps a warehouse staffing gap. The coordinator updates the tracker with the supplier’s proposed window, identifies the affected receiving slot, and sends both options to the operations lead. Once the lead decides, the coordinator records the confirmed schedule and tells the downstream owner.",
+        "An end-of-day review finds requests marked in progress with no next check. The coordinator verifies their most recent activity, groups the items waiting on the same input, and assigns each a named dependency owner. The weekly report makes the unresolved handoffs visible."
       ],
       "faqs": [
         {
-          "question": "What should be ready before operations coordination starts?",
-          "answer": "Provide a representative work sample, the current instructions, system access rules, expected turnaround, and the person who will answer exceptions."
+          "question": "Which lane works best for a pilot?",
+          "answer": "Choose a recurring queue with accessible examples, an agreed due-date rule, and a manager who can resolve exceptions. Supplier follow-ups and recurring internal requests are practical starting points."
         },
         {
-          "question": "How is quality checked for operations coordination?",
-          "answer": "The team uses required-field checks, saved evidence, and reviewer sampling. Results are discussed in a regular client review rather than hidden inside a general activity total."
+          "question": "Does the coordinator change priorities?",
+          "answer": "The coordinator follows the priority rules you approve. Conflicting priorities go to your operations lead together with the deadlines and dependencies at stake."
         },
         {
-          "question": "Can the role make judgment calls?",
-          "answer": "Only routine choices that are explicitly documented. Commercial, legal, policy, people, and other material decisions stay with an authorized client owner."
-        },
-        {
-          "question": "How does the service begin?",
-          "answer": "Start with one bounded queue and a small set of examples. Calibrate the checklist and escalation path, then expand volume only after the quality evidence is stable."
+          "question": "What does the next shift receive?",
+          "answer": "Each open item includes its current owner, pending input, due date, and next check. The handoff calls out which decisions are time-sensitive and links to the source records."
         }
       ],
       "related": [
@@ -101,7 +95,9 @@
       ],
       "image": "/studio-20261113/operations-coordination.webp",
       "alt": "A diverse team collaborating on a project in a modern office setting, showcasing teamwork and creativity.",
-      "position": "50% 45%"
+      "position": "50% 45%",
+      "cta": "Request an operations coordination scoping call",
+      "serviceDescription": "Keep recurring requests, logistical dependencies, and due dates visible with an offshore coordinator and a clear owner for each next decision."
     },
     {
       "slug": "executive-administration",
@@ -175,59 +171,53 @@
       "slug": "customer-support-operations",
       "title": "Customer Support Operations",
       "description": "Filipino support specialists can triage inbound conversations, apply approved response guides, document outcomes, and escalate refunds or unusual cases.",
-      "intro": "Filipino support specialists can triage inbound conversations, apply approved response guides, document outcomes, and escalate refunds or unusual cases. A defined role gives recurring work a dependable place to land. Instead of asking your team to remember each loose end, agree what starts the task, what a useful finish looks like, and when a question must return to your manager.",
+      "intro": "Use a Philippines-based support team for an established inbox, chat queue, or other agreed channel. Before training begins, define the hours and languages the role covers, the cases agents can close, and how an urgent case reaches the on-duty owner.",
       "audience": "For support leaders with a repeatable inbound queue who need faster triage, consistent records, and clear escalations while policy exceptions remain under client control.",
       "scope": [
-        "Customer Support Operations covers customer support work such as triaging messages by approved reason and urgency rules.",
-        "The customer support specialist can also handle sending approved responses and documenting outcomes within a documented queue and schedule.",
-        "The lane can include preparing escalations with a complete customer timeline, with unusual cases returned to a named client owner."
+        "Triage incoming requests by reason and urgency, using the same categories across the assigned channels.",
+        "Use approved response guides for routine requests. Record what the customer was told and what happens next.",
+        "Review a sample of conversations for accuracy, tone, policy adherence, and the quality of the case record."
       ],
       "inputs": [
-        "Support policies, approved macros, and channel service levels",
-        "Examples of routine cases and escalation triggers",
-        "Account access, identity checks, and refund boundaries"
+        "Coverage hours, supported languages, and your response targets",
+        "Current response guides, tagged example tickets, and a named trainer",
+        "Escalation rules with a primary and backup owner for each urgent category"
       ],
       "outputs": [
-        "A categorized and current support queue",
-        "Complete case records with response evidence",
-        "An escalation packet for policy or refund decisions"
+        "A tagged queue showing case status, last response, and next action",
+        "A quality scorecard with the sampled tickets, review notes, and coaching actions",
+        "A weekly report covering first-response time, resolution rate, and open escalations, with the calculation agreed up front"
       ],
       "controls": [
-        "Required-field and source checks are completed before each customer support item is closed.",
-        "A reviewer samples completed records against approved examples and records the reason for rework.",
-        "Queue age, exceptions, accuracy, and unresolved questions are reviewed with the client each week."
+        "Calibrate the scorecard on the same tickets before comparing agent reviews.",
+        "Report response times against agreed coverage hours. Keep reopened cases visible in the resolution figures.",
+        "Spot-check escalations for a timeline, linked evidence, named owner, and response deadline."
       ],
       "workflow": [
-        "Agree the queue, service levels, owners, and examples for customer support before access is granted.",
-        "The customer support specialist reviews new work, checks required fields, and records missing information.",
-        "Routine items move through the approved checklist while exceptions are paused and routed to the client owner.",
-        "Completed work is logged with evidence, then sampled during the weekly review so the instructions can improve."
+        "Agree coverage and case types, then practice on redacted tickets before live access is granted.",
+        "Start on a bounded queue and use short calibration sessions to resolve unclear cases.",
+        "Review the sampled tickets and open escalations with your support lead each week. Update the response guide when the policy owner confirms a change."
       ],
       "boundaries": [
-        "Refunds, credits, and policy exceptions remains a client decision and is never inferred by the delivery team.",
-        "Legal, safety, fraud, or high-risk customer responses requires approval from the named client owner before work continues."
+        "Your policy owner decides refund exceptions, credits, and any change to approved wording.",
+        "The agent sends fraud or safety concerns to the named escalation contact using the response your team has approved."
       ],
       "scenarios": [
-        "The inbox has inconsistent tags and unclear urgency. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
-        "Agents spend time rebuilding context for escalated cases. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
-        "Leaders need quality evidence beyond ticket volume. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context."
+        "A shipment is marked delivered, but the customer says it never arrived. The agent logs the carrier scan, confirms the address through the approved verification steps, and sends the permitted acknowledgment. The case goes to the order team with the delivery record, the requested remedy, and the date the customer expects an update.",
+        "The evening chat queue grows after a product update. The shift lead flags the common account-access issue, separates affected cases from password resets, and records which replies are awaiting a product decision. The morning lead can assign the remaining cases without opening every transcript."
       ],
       "faqs": [
         {
-          "question": "What should be ready before customer support operations starts?",
-          "answer": "Provide a representative work sample, the current instructions, system access rules, expected turnaround, and the person who will answer exceptions."
+          "question": "Can we begin with email and add chat later?",
+          "answer": "Yes. Define chat coverage and escalation expectations as a separate step once email reviewers agree that the case notes and policy checks are consistent."
         },
         {
-          "question": "How is quality checked for customer support?",
-          "answer": "The team uses required-field checks, saved evidence, and reviewer sampling. Results are discussed in a regular client review rather than hidden inside a general activity total."
+          "question": "How do we know a refund exception was handed over?",
+          "answer": "The ticket stays open or moves to the agreed escalation status. It includes the case history, evidence, and the next update due, with the refund decision assigned to your policy owner."
         },
         {
-          "question": "Can the role make judgment calls?",
-          "answer": "Only routine choices that are explicitly documented. Commercial, legal, policy, people, and other material decisions stay with an authorized client owner."
-        },
-        {
-          "question": "How does the service begin?",
-          "answer": "Start with one bounded queue and a small set of examples. Calibrate the checklist and escalation path, then expand volume only after the quality evidence is stable."
+          "question": "What goes in a weekly support report?",
+          "answer": "Include the volume by channel and reason, response and resolution measures with agreed definitions, open escalation age, and recurring issues. Link to sampled tickets so your lead can review the evidence."
         }
       ],
       "related": [
@@ -237,7 +227,9 @@
       ],
       "image": "/studio-20261113/customer-support-operations.webp",
       "alt": "Smiling call center agents wearing headsets, working together in a modern office setting.",
-      "position": "50% 45%"
+      "position": "50% 45%",
+      "cta": "Request a customer support staffing proposal",
+      "serviceDescription": "Staff a dedicated customer support queue with agreed channel coverage, consistent case notes, and escalations your policy owner can act on."
     },
     {
       "slug": "sales-operations-support",
