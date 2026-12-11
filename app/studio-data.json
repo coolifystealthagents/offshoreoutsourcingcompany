@@ -240,7 +240,8 @@
       "scope": [
         "Sales Operations Support covers sales operations work such as checking lead records and routing approved assignments.",
         "The sales operations specialist can also handle preparing follow-up queues and missing-field requests within a documented queue and schedule.",
-        "The lane can include flagging stalled opportunities and stage inconsistencies, with unusual cases returned to a named client owner."
+        "The lane can include flagging stalled opportunities and stage inconsistencies, with unusual cases returned to a named client owner.",
+        "Coordinate qualified appointment scheduling and approved follow-up within sales calendar rules."
       ],
       "inputs": [
         "Lifecycle definitions, territory rules, and required CRM fields",
@@ -270,7 +271,8 @@
       "scenarios": [
         "New leads wait because assignment rules are applied manually. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
         "Pipeline stages do not match the latest customer activity. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
-        "Duplicate and incomplete records distort weekly reporting. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context."
+        "Duplicate and incomplete records distort weekly reporting. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
+        "A prospect requests a demo and includes their operations lead. Verify the sales team’s required attendees and share a handoff with the question they want addressed."
       ],
       "faqs": [
         {
@@ -288,6 +290,10 @@
         {
           "question": "How does the service begin?",
           "answer": "Start with one bounded queue and a small set of examples. Calibrate the checklist and escalation path, then expand volume only after the quality evidence is stable."
+        },
+        {
+          "question": "Can appointment setting use a controlled calendar?",
+          "answer": "Yes. Agree released slots, criteria, confirmed and pending states, permitted reminders, and the sales owner who accepts the handoff."
         }
       ],
       "related": [
@@ -512,7 +518,8 @@
       "scope": [
         "Reporting Administration covers reporting administration work such as collecting approved source files on schedule.",
         "The reporting specialist can also handle refreshing defined calculations and reconciliation checks within a documented queue and schedule.",
-        "The lane can include preparing publication notes and discrepancy escalations, with unusual cases returned to a named client owner."
+        "The lane can include preparing publication notes and discrepancy escalations, with unusual cases returned to a named client owner.",
+        "Prepare data sets and validation notes for an approved business intelligence workflow."
       ],
       "inputs": [
         "Report definitions, calculation logic, and reporting calendar",
@@ -542,7 +549,8 @@
       "scenarios": [
         "Recurring reports depend on manual source collection. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
         "Teams debate metrics because definitions are not attached. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
-        "Reviewers need discrepancies highlighted before publication. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context."
+        "Reviewers need discrepancies highlighted before publication. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
+        "A dashboard shows a jump after a system field changes. Tie the figures to each source period and label the scope change for the BI owner. The analyst decides how the change affects interpretation."
       ],
       "faqs": [
         {
@@ -560,6 +568,10 @@
         {
           "question": "How does the service begin?",
           "answer": "Start with one bounded queue and a small set of examples. Calibrate the checklist and escalation path, then expand volume only after the quality evidence is stable."
+        },
+        {
+          "question": "Can you support a business intelligence reporting team?",
+          "answer": "Prepare approved source extracts, refresh documented dashboards, and record quality flags. Your BI lead owns modeling, analytical interpretation and new metrics."
         }
       ],
       "related": [
@@ -852,7 +864,8 @@
       "scope": [
         "Finance Administration covers finance administration work such as preparing invoice records and completeness checks.",
         "The finance operations specialist can also handle matching routine transactions to approved source evidence within a documented queue and schedule.",
-        "The lane can include maintaining discrepancy queues and follow-up notes, with unusual cases returned to a named client owner."
+        "The lane can include maintaining discrepancy queues and follow-up notes, with unusual cases returned to a named client owner.",
+        "Prepare ledger and payroll reconciliation packets for the authorized accounting owner."
       ],
       "inputs": [
         "Invoice requirements, coding references, and source locations",
@@ -882,7 +895,8 @@
       "scenarios": [
         "Invoices arrive without required evidence or coding. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
         "Routine reconciliations consume qualified finance time. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
-        "Approvers need discrepancies separated from clean items. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context."
+        "Approvers need discrepancies separated from clean items. The support professional captures the relevant source information, follows the agreed checklist, and keeps any unresolved question visible. Your named owner receives a concise handoff with the evidence and next action, so the record can move forward without a new search for context.",
+        "A payroll export and ledger post cover different cutoff dates. Label the timing difference and attach the relevant records, then route the proposed treatment to the controller."
       ],
       "faqs": [
         {
@@ -900,6 +914,10 @@
         {
           "question": "How does the service begin?",
           "answer": "Start with one bounded queue and a small set of examples. Calibrate the checklist and escalation path, then expand volume only after the quality evidence is stable."
+        },
+        {
+          "question": "How are accounting and payroll roles scoped?",
+          "answer": "Agree responsibilities, systems, access and qualified review when selecting the role. The responsible accounting or payroll owner approves entries, pay changes, filings and release of funds."
         }
       ],
       "related": [
@@ -978,6 +996,246 @@
       "image": "/studio-20261113/process-documentation.webp",
       "alt": "Women working together on a business project with laptops and charts. Collaborative and diverse environment.",
       "position": "50% 45%"
+    },
+    {
+      "slug": "ecommerce-returns-management-outsourcing",
+      "title": "eCommerce Returns Processing",
+      "description": "Handle approved returns requests, authorization checks, and warehouse and refund handoffs from a single return record.",
+      "serviceDescription": "Handle approved returns requests, authorization checks, and warehouse and refund handoffs from a single return record.",
+      "intro": "A return spans the storefront, carrier, and warehouse. Record the original order, returned quantity, policy version, and tracking reference so a refund or restock decision has a source trail.",
+      "audience": "Online retailers with an established returns policy, order records, and responsible warehouse and billing owners.",
+      "scope": [
+        "Receive requests and check order date, product, quantity, and approved policy.",
+        "Prepare return authorizations or labels within documented rules.",
+        "Track inbound scans and receipt discrepancies before issuing any disposition."
+      ],
+      "inputs": [
+        "Approved return policy and exception matrix",
+        "Order lookup and carrier records",
+        "Refund, inventory and warehouse owners"
+      ],
+      "outputs": [
+        "Return case with policy, item and tracking evidence",
+        "Held refund and damaged or missing item queue",
+        "Weekly returned, inspected and pending status handoff"
+      ],
+      "workflow": [
+        "Define return states and the source that confirms each one.",
+        "Capture and route each request, then reconcile it to warehouse receipt.",
+        "Give billing and inventory the evidence and a named decision owner before closing the case."
+      ],
+      "controls": [
+        "Confirm SKU, item quantity and prior refund status.",
+        "Keep warehouse inspection and carrier delivery in different fields.",
+        "Sample exceptions with the responsible manager."
+      ],
+      "boundaries": [
+        "Customer policy and exceptions are approved by the retailer.",
+        "Authorized owners approve refunds, inventory adjustments and replacements."
+      ],
+      "scenarios": [
+        "A carrier marks a parcel delivered, but the warehouse recorded only one of two items. Keep the refund and inventory changes pending and route the evidence to the warehouse lead.",
+        "A customer asks for a return outside the normal window. Capture their reason and order evidence, then send it to the owner who can approve an exception."
+      ],
+      "faqs": [
+        {
+          "question": "Who decides whether a return is eligible?",
+          "answer": "The team follows your documented eligibility rule. Disputed, damaged, or out-of-window cases go to the authorized owner."
+        },
+        {
+          "question": "What happens after a return arrives?",
+          "answer": "Track the actual receipt and inspection state before closing the return or preparing its refund handoff. The owner confirms the final disposition."
+        }
+      ],
+      "related": [
+        "ecommerce-operations",
+        "customer-support-operations",
+        "finance-administration"
+      ],
+      "cta": "Review your returns process",
+      "alt": "An operations specialist checking order paperwork at a workstation",
+      "image": "/studio-20261113/ecommerce-returns-management-outsourcing.webp",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "offshore-data-entry-services",
+      "title": "Offshore Data Entry Services",
+      "description": "Capture documents and forms into approved business systems with a reference trail and exceptions visible for review.",
+      "serviceDescription": "Capture documents and forms into approved business systems with a reference trail and exceptions visible for review.",
+      "intro": "A batch is useful when each row can be traced back to its form, page, or original system. Decide how to handle spelling, dates, missing fields and duplicate identifiers before anyone enters the first record.",
+      "audience": "Operations teams with recurring forms or document capture and a defined spreadsheet, CRM, or database destination.",
+      "scope": [
+        "Capture data from approved source documents and mapped fields.",
+        "Run required-field, date-format, allowed-value and duplicate checks.",
+        "Prepare an import file or enter staged records within the approved permissions."
+      ],
+      "inputs": [
+        "Current field dictionary, approved templates and sample records",
+        "Named source, destination and access owner",
+        "Acceptance rules and response cadence"
+      ],
+      "outputs": [
+        "Staged records linked to source identifiers",
+        "Error, duplicate and missing-field register",
+        "Batch totals and a review sample with corrections"
+      ],
+      "workflow": [
+        "Calibrate against a sample that includes incomplete and repeated documents.",
+        "Enter the batch and compare critical fields with each source.",
+        "Separate completed, held and rejected records and send the batch to the reviewer."
+      ],
+      "controls": [
+        "Keep leading zeros and source identifier formatting when required.",
+        "Compare record counts before and after import.",
+        "Preserve a source reference for each corrected field."
+      ],
+      "boundaries": [
+        "Your data owner decides new field definitions, merges and source conflicts.",
+        "Production record changes follow client access and approval rules."
+      ],
+      "scenarios": [
+        "Two forms use the same organization name with different IDs. Record both source references and keep entries separate until the data owner reviews the conflict.",
+        "A document has a date written without a year. Leave the field in the exception register and request a verified correction."
+      ],
+      "faqs": [
+        {
+          "question": "Can the team do CRM updates as well as spreadsheet entry?",
+          "answer": "Yes, within an approved field and access map. Write routine changes to the agreed queue and keep uncertain ownership or duplicate records visible for review."
+        },
+        {
+          "question": "How is a finished batch checked?",
+          "answer": "Compare batch counts and sample high-risk or frequently changed fields against source records. Give reviewers the original record and every exception reason."
+        }
+      ],
+      "related": [
+        "data-quality-review",
+        "crm-administration",
+        "reporting-administration"
+      ],
+      "cta": "Discuss a data entry queue",
+      "alt": "Hands checking entries beside a workstation keyboard",
+      "image": "/studio-20261113/offshore-data-entry-services.webp",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "outsourced-lead-generation",
+      "title": "Outsourced Lead Generation",
+      "description": "Work from approved target lists, capture qualification evidence, and pass booked or actionable conversations to the right sales owner.",
+      "serviceDescription": "Work from approved target lists, capture qualification evidence, and pass booked or actionable conversations to the right sales owner.",
+      "intro": "An activity queue and a sales pipeline answer different questions. Set the fit criteria, outreach permissions, and what sales must accept before a lead advances. Track unanswered outreach separately from a qualified reply.",
+      "audience": "Sales teams with a written account profile, controlled outreach rules, and available account owners.",
+      "scope": [
+        "Research approved account targets and validate contact records.",
+        "Use authorized email or calling procedures to record fit and response.",
+        "Book meetings within published rules and route unanswered questions or opt-outs."
+      ],
+      "inputs": [
+        "Target account profile and approved list sources",
+        "Current messaging, contact permissions and suppression rules",
+        "CRM stages, calendar rules and sales owner"
+      ],
+      "outputs": [
+        "Source-backed target and outreach record",
+        "Qualification and meeting handoff notes",
+        "Disposition and accepted-handoff summary"
+      ],
+      "workflow": [
+        "Validate the audience and confirm the actions the caller may take.",
+        "Record the response and documented fit facts in the CRM.",
+        "Hand qualified conversations to the sales owner with availability, source details and unresolved questions."
+      ],
+      "controls": [
+        "Sample list source and script versions.",
+        "Track reaching, qualifying, booking and held meetings as separate stages.",
+        "Review duplicate actions and suppress contacts under approved rules."
+      ],
+      "boundaries": [
+        "Sales owns pricing, negotiation and advancement decisions.",
+        "Your team approves audience sources, message rules and claims."
+      ],
+      "scenarios": [
+        "A contact is interested but another team owns procurement. Capture the stated need and check the approved attendee rules before handing the meeting to sales.",
+        "A warm account asks for email follow-up only. Record the preference and stop any conflicting call sequence under the approved instructions."
+      ],
+      "faqs": [
+        {
+          "question": "What does sales get with a meeting?",
+          "answer": "A source-backed record of the contact, topic, stated fit, meeting time and time zone, unresolved questions, and responsible account owner."
+        },
+        {
+          "question": "Can we start with one segment?",
+          "answer": "Yes. Test one approved segment and compare accepted handoffs before adding more audiences or channels."
+        }
+      ],
+      "related": [
+        "sales-operations-support",
+        "crm-administration",
+        "reporting-administration"
+      ],
+      "cta": "Plan your lead handoff",
+      "alt": "An outbound operations specialist wearing a headset at a desk",
+      "image": "/studio-20261113/outsourced-lead-generation.webp",
+      "position": "50% 50%"
+    },
+    {
+      "slug": "logistics-bpo-services",
+      "title": "Logistics Back-Office Support",
+      "description": "Prepare freight invoices and shipping paperwork with matched references, documented exceptions, and an owner for every blocked shipment record.",
+      "serviceDescription": "Prepare freight invoices and shipping paperwork with matched references, documented exceptions, and an owner for every blocked shipment record.",
+      "intro": "Freight paperwork arrives from carriers, brokers, and warehouse systems at different times. Link the billed shipment, movement reference, and contract or rate support so an exception can be resolved before payment or dispatch decisions.",
+      "audience": "Shippers and logistics teams with recurring freight invoices or shipping documents and a named operations reviewer.",
+      "scope": [
+        "Check freight bills against the shipment ID, approved rate and supporting records.",
+        "Index bills of lading, air waybills and proof-of-delivery records.",
+        "Log missing paperwork and service variances for the designated owner."
+      ],
+      "inputs": [
+        "Approved shipment and carrier records",
+        "Freight invoices and source document rules",
+        "Rate reference, exception matrix and responsible owners"
+      ],
+      "outputs": [
+        "Linked freight invoice and shipment worklist",
+        "Held accessorial, mismatch and missing evidence report",
+        "Aged documents and decisions for operations or finance"
+      ],
+      "workflow": [
+        "Register freight bills by shipment and service date.",
+        "Match transportation records and identify missing or conflicting fields.",
+        "Send the exception to the commercial or operations owner and retain their approved action."
+      ],
+      "controls": [
+        "Use shipment reference, carrier and movement date together.",
+        "Keep invoice differences separate from shipment exceptions.",
+        "Reconcile the register with the approved period-end feed."
+      ],
+      "boundaries": [
+        "Carrier terms, customs and dispatch decisions belong to your specialists.",
+        "Authorized finance personnel approve payable amounts and release of funds."
+      ],
+      "scenarios": [
+        "A detention charge appears on a freight invoice without the required timestamp evidence. Hold the line and route the case with the rate reference and shipment paperwork.",
+        "Two movements share a purchase order. Match by the shipment and leg identifiers before linking the freight bill."
+      ],
+      "faqs": [
+        {
+          "question": "What if shipping paperwork is missing?",
+          "answer": "Record the missing document type, shipment and owner, then follow the approved carrier or warehouse query. Keep the document hold visible through review."
+        },
+        {
+          "question": "Who approves freight invoice differences?",
+          "answer": "The responsible logistics or finance owner decides after reviewing the rate, shipment and billed evidence."
+        }
+      ],
+      "related": [
+        "operations-coordination",
+        "vendor-coordination",
+        "finance-administration"
+      ],
+      "cta": "Discuss your logistics paperwork queue",
+      "alt": "Back-office specialist organizing a set of shipping-related records",
+      "image": "/studio-20261113/logistics-bpo-services.webp",
+      "position": "50% 50%"
     }
   ],
   "photos": {

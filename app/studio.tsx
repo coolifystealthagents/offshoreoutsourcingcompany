@@ -23,6 +23,7 @@ const directoryGroups = [
   { id: 'operating-desk', title: 'The operating desk', note: 'Coordinate work, own the handoffs, and keep decisions visible.', slugs: ['operations-coordination', 'executive-administration', 'project-tracking', 'vendor-coordination', 'process-documentation'] },
   { id: 'customer-and-sales', title: 'Customer and sales operations', note: 'Support requests and maintain the records your commercial team depends on.', slugs: ['customer-support-operations', 'sales-operations-support', 'knowledge-base-management', 'ecommerce-operations', 'crm-administration'] },
   { id: 'internal-controls', title: 'Back-office records', note: 'Keep reporting, finance, and recruitment queues ready for review.', slugs: ['data-quality-review', 'reporting-administration', 'recruitment-coordination', 'finance-administration'] },
+  { id: 'specialist-operations', title: 'Specialist operating queues', note: 'Compare specific delivery work in returns, data entry, sales, and logistics.', slugs: ["ecommerce-returns-management-outsourcing", "offshore-data-entry-services", "outsourced-lead-generation", "logistics-bpo-services"] },
 ];
 
 function ServiceDirectory() {
