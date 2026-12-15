@@ -1,0 +1,110 @@
+{
+  "crm-administration": {
+    "heading": "Verify linked activity before changing a CRM record",
+    "example": "A second account record uses the same domain but has a different active opportunity. Prepare a merge review showing the accounts, linked opportunities, and activity owners. Wait for the CRM lead’s decision before changing relationships.",
+    "question": "How should legacy attribution be handled during a merge?",
+    "answer": "Retain dated source fields and flag conflicts so the CRM owner can choose which values flow into reports."
+  },
+  "customer-support-operations": {
+    "heading": "Keep an unresolved order question with the right team",
+    "example": "A ticket combines a delivery question and a policy request. Answer the supported delivery part using the approved response, identify which request needs review, and transfer the remaining issue with order evidence and a promised update date.",
+    "question": "Can cases stay open after the first reply?",
+    "answer": "Yes. Record which question remains open, who owns it, and when the customer should receive an update."
+  },
+  "data-quality-review": {
+    "heading": "Measure a rule change against the same sample",
+    "example": "A validation rule begins rejecting addresses that passed last week. Compare the same sample under both rules and show affected fields and likely causes. The data owner can approve a correction without guessing which change caused the spike.",
+    "question": "How does a reviewer verify an exception list?",
+    "answer": "Share the rule version, sample dates, original fields, and the specific condition each entry failed."
+  },
+  "ecommerce-operations": {
+    "heading": "Trace a listing correction across sales channels",
+    "example": "A product page description is corrected while a marketplace still shows the old attribute. Track each channel separately, attach the approved source, and give the ecommerce owner a list of pending changes before calling the update complete.",
+    "question": "Which listings need separate approval?",
+    "answer": "Follow the store’s rules for copy, pricing, product claims, and imagery. Record any channel approval still outstanding."
+  },
+  "ecommerce-returns-management-outsourcing": {
+    "heading": "Track a replacement and a return as related records",
+    "example": "A customer asks for an exchange. The carrier shows the original item in transit while fulfilment awaits approval to ship a replacement. Link both records and flag which action remains with the authorized returns owner.",
+    "question": "Who can release a replacement order?",
+    "answer": "The designated owner authorizes it according to the store’s exchange rules and available documentation."
+  },
+  "executive-administration": {
+    "heading": "Keep a decision brief current across late changes",
+    "example": "A meeting moves and a revised decision memo arrives at the same time. Update the meeting reference, show the new memo version and review deadline, and confirm the executive has a single link to the current material.",
+    "question": "How are decision drafts distinguished from approved material?",
+    "answer": "Label each version and maintain one approved distribution link once the document owner confirms it."
+  },
+  "finance-administration": {
+    "heading": "Keep a recurring approval visible after a calendar change",
+    "example": "A recurring finance deadline falls on a holiday. Confirm the revised review cutoff with the finance owner and update the handoff log with the source record and backup reviewer. Flag dependencies still due on the original date.",
+    "question": "Can support revise approval authority?",
+    "answer": "The client assigns authorized approvers. Operational support keeps the routing and due dates accurate."
+  },
+  "knowledge-base-management": {
+    "heading": "Retire stale instructions without losing their history",
+    "example": "A troubleshooting article describes a screen that has changed. Record the gap, attach the new approved instructions to a review draft, and identify linked articles that also need an update before publication.",
+    "question": "Who signs off on support instructions?",
+    "answer": "The content or process owner reviews operational accuracy and approves publication."
+  },
+  "logistics-bpo-services": {
+    "heading": "Preserve carrier evidence through a supplier delay",
+    "example": "A carrier scan shows pickup while the supplier portal still shows pending dispatch. Record carrier, shipment reference, and source timestamps side by side, then route the discrepancy with its next update time to the logistics owner.",
+    "question": "Can the team promise a delivery date?",
+    "answer": "Use approved customer updates and confirmed carrier information. Escalate any request that requires an exception or a new commitment."
+  },
+  "offshore-data-entry-services": {
+    "heading": "Keep ambiguous source fields visible after a batch import",
+    "example": "Several invoice dates are legible only as month and year. Use the approved incomplete-field rule, preserve the source images, and separate affected records in the review file instead of filling in a date by inference.",
+    "question": "What evidence shows an upload matched the input set?",
+    "answer": "Record source count, accepted count, exceptions, and the import acknowledgment for the approved batch."
+  },
+  "operations-coordination": {
+    "heading": "Identify which teams depend on an incomplete release",
+    "example": "An internal request is approved but one dependency lacks a confirmed owner. Add the ownership question to the status record and explain which downstream tasks can proceed and which remain blocked.",
+    "question": "When should a queue status be updated?",
+    "answer": "Use the team’s agreed cadence and update sooner when a dependency, approver, or customer commitment changes."
+  },
+  "outsourced-lead-generation": {
+    "heading": "Keep a researched contact with its eligibility evidence",
+    "example": "A prospective account matches the target segment, but the named contact has moved roles. Record the company evidence and the stale contact source, then route the record for approval before it enters any outreach list.",
+    "question": "How are excluded prospects documented?",
+    "answer": "Retain the exclusion reason and relevant source or suppression check without adding excluded contacts to active outreach."
+  },
+  "process-documentation": {
+    "heading": "Show the handoff that appears only in exceptions",
+    "example": "A fulfillment procedure works for standard orders but lacks a path for an incomplete address. Ask the process owner to validate what happens next and document the exception with its trigger, authorized decision maker, and expected record.",
+    "question": "How is a procedure accepted for use?",
+    "answer": "Have the owner review it against a typical case and a known exception, then publish the approved revision."
+  },
+  "project-tracking": {
+    "heading": "Keep milestone movement visible across weekly snapshots",
+    "example": "A dependency moved by one week while the project target has yet to be revised. Show both the previously confirmed milestone and proposed adjustment, with links to the dependency and pending decision.",
+    "question": "What should a project status note distinguish?",
+    "answer": "Show completed work, open dependencies, and decisions due as separate entries with dates and owners."
+  },
+  "recruitment-coordination": {
+    "heading": "Preserve candidate communication when an interview changes",
+    "example": "A panel member becomes unavailable after candidates received confirmation. Keep the original invitation, clear proposed alternatives with the recruiter, and record which candidates acknowledged the new slot.",
+    "question": "Can a coordinator decide whether to advance an applicant?",
+    "answer": "The hiring owner makes selection decisions. Coordination can maintain schedules, approved communication, and status records."
+  },
+  "reporting-administration": {
+    "heading": "Make a late data arrival visible in a recurring report",
+    "example": "One business unit misses the usual source cutoff. Mark its contribution pending and identify the effect on totals. After the export arrives, issue a clearly versioned report with the updated figures and source timestamp.",
+    "question": "What should a correction note cover?",
+    "answer": "State which report lines changed, which source caused the change, and when the corrected version was issued."
+  },
+  "sales-operations-support": {
+    "heading": "Show why a deal is still absent from a forecast",
+    "example": "A salesperson moves a deal to the next stage, but key forecast fields remain blank. Capture the new stage and missing fields separately; route the item to the owner and leave the forecast treatment as agreed.",
+    "question": "Can administrative staff change forecast judgment?",
+    "answer": "Support can maintain evidence and flag incomplete records. The authorized sales leader decides forecast inclusion."
+  },
+  "vendor-coordination": {
+    "heading": "Track a revised delivery date through an open order",
+    "example": "A vendor confirms a later ship date after an expedited request. Update the communication log and have the purchasing owner review the changed delivery against downstream needs. Keep the acknowledgement attached to the original order.",
+    "question": "Who accepts changed commercial terms?",
+    "answer": "The client’s authorized procurement owner accepts changes. Support can record the proposal and route it for review."
+  }
+}
