@@ -130,6 +130,7 @@ export const services = [
 ] as const;
 
 const blogPostsSource = [
+  { "slug": "top-offshore-software-development-companies", "title": "Top 25 Offshore Software Development Companies", "excerpt": "Compare 25 providers for offshore software development companies, with service scope, buyer fit, and a checklist for choosing the right support.", "minutes": 16, "publishedAt": "2026-12-18", "image": "/images/blog/2026-12-18/top-offshore-software-development-companies.webp" },
   ...novemberEleventhBlogPosts,
   ...novemberThirdBlogPosts,
   ...novemberFourthBlogPosts,
