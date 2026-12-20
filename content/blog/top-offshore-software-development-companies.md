@@ -1,7 +1,7 @@
 ---
 slug: "top-offshore-software-development-companies"
 route: "/blog/top-offshore-software-development-companies"
-datePublished: 2026-12-18
+datePublished: 2026-12-19
 family: blog
 ---
 

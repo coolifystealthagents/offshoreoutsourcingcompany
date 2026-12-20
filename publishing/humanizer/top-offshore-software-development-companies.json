@@ -5,7 +5,7 @@
   "before_path": "publishing/humanizer/top-offshore-software-development-companies.before.md",
   "before_sha256": "c48e3409dfe57c11184cd06355be6756c360abb04afa812ee9c1171483791ab3",
   "audit_path": "publishing/humanizer/top-offshore-software-development-companies.audit.md",
-  "final_sha256": "1d25e343b1adbcc572c0ffaf143dc20625385b164fb298cccc200c2a55cb5c02",
+  "final_sha256": "f7785b7b11f720b99fb0a02bedf6b3f3b681c78a76babada52e4a8d221776d52",
   "passes": [
     "humanize",
     "audit",

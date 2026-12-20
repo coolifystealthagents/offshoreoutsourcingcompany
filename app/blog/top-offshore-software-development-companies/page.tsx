@@ -7,7 +7,7 @@ import { Header, Footer, CTA } from '../../components';
 const SLUG = 'top-offshore-software-development-companies';
 const TITLE = 'Top 25 Offshore Software Development Companies';
 const DESCRIPTION = 'Compare 25 providers for offshore software development companies, with service scope, buyer fit, and a checklist for choosing the right support.';
-const DATE = '2026-12-18';
+const DATE = '2026-12-19';
 const SITE = 'https://offshoreoutsourcingcompany.com';
 const URL = `${SITE}/blog/${SLUG}`;
 const HERO = '/images/blog/2026-12-18/top-offshore-software-development-companies.webp';
@@ -303,7 +303,7 @@ export default function Page() {
             <div className="top25-hero-copy">
               <p className="top25-eyebrow">Philippines staffing blog</p>
               <h1>{TITLE}</h1>
-              <p className="top25-meta"><time dateTime={DATE}>Published December 18, 2026</time></p>
+              <p className="top25-meta"><time dateTime={DATE}>Published December 19, 2026</time></p>
               <p className="top25-lead">{DESCRIPTION}</p>
             </div>
             <img className="top25-hero-img" src={HERO} alt={TITLE} width="1200" height="630" />
